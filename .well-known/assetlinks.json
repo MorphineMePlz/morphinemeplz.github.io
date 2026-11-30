@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.azizgeidar.addictedgym",
+      "sha256_cert_fingerprints": [
+        "51:77:5F:E1:37:5D:4A:A3:8D:37:28:EE:A6:0C:08:08:3A:24:4D:7F:F9:B8:93:CF:94:4D:35:40:40:C5:93:C0",
+        "04:05:88:0C:95:A1:B6:6A:25:28:AD:46:49:78:85:E2:61:4B:21:73:AC:C9:BA:81:9C:2B:BF:B7:81:1F:1C:FB"
+      ]
+    }
+  }
+]

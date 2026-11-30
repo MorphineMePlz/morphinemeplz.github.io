@@ -1,0 +1,33 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TSQ6DL62KG.com.azizgeidar.addictedgym"],
+        "components": [
+          {
+            "/": "/addicted-gym-legal/invite.html",
+            "?": { "u": "?*" },
+            "comment": "Invitation link: invite.html?u=<nick>"
+          },
+          {
+            "/": "/addicted-gym-legal/invite",
+            "?": { "u": "?*" },
+            "comment": "The same page without .html"
+          },
+          {
+            "/": "/addicted-gym-legal/u/*",
+            "comment": "Path form, kept for later"
+          }
+        ]
+      },
+      {
+        "appID": "TSQ6DL62KG.com.azizgeidar.addictedgym",
+        "paths": [
+          "/addicted-gym-legal/invite.html",
+          "/addicted-gym-legal/invite",
+          "/addicted-gym-legal/u/*"
+        ]
+      }
+    ]
+  }
+}
